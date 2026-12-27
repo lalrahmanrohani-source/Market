@@ -3,9 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Market - Modern Digital Platform</title>
+    <title>MARKET - The All-In-One Marketplace</title>
     <!-- Google Fonts -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <!-- External CSS -->
@@ -13,24 +13,52 @@
 </head>
 <body>
 
-    <!-- Navigation Bar with Stylish Logo -->
+    <!-- Header & Navigation Bar -->
     <nav class="navbar">
         <div class="nav-container">
-            <!-- Modern Logo -->
+            
+            <!-- Professional Custom SVG Logo -->
             <a href="#" class="logo">
-                <span class="logo-box">
-                    <i class="fas fa-bag-shopping"></i>
-                </span>
-                Market<span class="logo-dot">.</span>
+                <div class="logo-icon-wrap">
+                    <svg class="market-logo-svg" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="logoGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#ff5722"/>
+                                <stop offset="50%" stop-color="#6366f1"/>
+                                <stop offset="100%" stop-color="#06b6d4"/>
+                            </linearGradient>
+                            <linearGradient id="accentGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#f59e0b"/>
+                                <stop offset="100%" stop-color="#ec4899"/>
+                            </linearGradient>
+                        </defs>
+                        <!-- Modern Hexagon Prism Badge -->
+                        <path d="M24 4L42 14V34L24 44L6 34V14L24 4Z" stroke="url(#logoGrad)" stroke-width="3" stroke-linejoin="round" fill="rgba(99, 102, 241, 0.08)"/>
+                        <!-- Center Core Star & Infinity Loop -->
+                        <path d="M24 14L29 21H38L31 26L34 34L24 29L14 34L17 26L10 21H19L24 14Z" fill="url(#accentGrad)"/>
+                    </svg>
+                </div>
+                <div class="logo-text-group">
+                    <span class="brand-title">MARKET</span>
+                    <span class="brand-subtitle">ALL IN ONE</span>
+                </div>
             </a>
 
+            <!-- Search Bar -->
+            <div class="nav-search">
+                <i class="fas fa-search"></i>
+                <input type="text" placeholder="Search cars, real estate, phones, pets...">
+            </div>
+
+            <!-- Navigation Links -->
             <ul class="nav-menu" id="nav-menu">
-                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#categories" class="nav-link">Categories</a></li>
+                <li><a href="#featured" class="nav-link">Featured</a></li>
                 <li><a href="#about" class="nav-link">About</a></li>
-                <li><a href="#services" class="nav-link">Services</a></li>
-                <li><a href="#portfolio" class="nav-link">Products</a></li>
                 <li><a href="#contact" class="nav-link">Contact</a></li>
+                <li><a href="#contact" class="btn btn-post"><i class="fas fa-plus-circle"></i> Post Ad</a></li>
             </ul>
+
             <div class="hamburger" id="hamburger">
                 <i class="fas fa-bars"></i>
             </div>
@@ -40,113 +68,162 @@
     <!-- Hero Section -->
     <section class="hero" id="home">
         <div class="hero-content">
-            <h1>Welcome to Market</h1>
-            <p>Your premier destination for world-class digital products, services, and creative solutions tailored for modern business.</p>
-            <div class="hero-btns">
-                <a href="#portfolio" class="btn btn-primary">Explore Market</a>
-                <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+            <span class="hero-badge"><i class="fas fa-bolt"></i> Afghanistan's Modern Open Market</span>
+            <h1>Buy, Sell & Find Anything</h1>
+            <p>From Cars and Real Estate to Mobile Phones, Electronics, Animals and everything in between.</p>
+            
+            <div class="hero-search-box">
+                <input type="text" placeholder="What are you looking for today?">
+                <button class="btn btn-primary"><i class="fas fa-search"></i> Search</button>
             </div>
         </div>
     </section>
 
-    <!-- About Section -->
-    <section class="section about" id="about">
+    <!-- Categories Section (Your Exact Items) -->
+    <section class="section categories" id="categories">
         <div class="container">
             <div class="section-title">
-                <h2>About Market</h2>
-                <p>Leading the way in digital innovation and quality</p>
+                <h2>Browse Categories</h2>
+                <p>Find exactly what you need from our verified categories</p>
             </div>
-            <div class="about-grid">
-                <div class="about-text">
-                    <h3>Empowering your growth through modern solutions.</h3>
-                    <p>At Market, we offer hand-crafted digital services and products built to standard perfection. Clean architecture, high performance, and unmatched quality are at our core.</p>
-                    <div class="features-list">
-                        <div><i class="fas fa-check-circle"></i> Premium Standards</div>
-                        <div><i class="fas fa-check-circle"></i> 24/7 Fast Support</div>
-                        <div><i class="fas fa-check-circle"></i> 100% Reliable & Secure</div>
+
+            <div class="categories-grid">
+                
+                <!-- 1. Cars & Vehicles -->
+                <div class="category-card">
+                    <div class="cat-icon car-bg">
+                        <i class="fas fa-car-side"></i>
                     </div>
+                    <h3>Vehicles & Cars</h3>
+                    <p>Sedans, SUVs, Trucks, Parts</p>
+                    <span class="cat-count">1,240+ Ads</span>
                 </div>
+
+                <!-- 2. Real Estate / Lands -->
+                <div class="category-card">
+                    <div class="cat-icon land-bg">
+                        <i class="fas fa-city"></i>
+                    </div>
+                    <h3>Lands & Property</h3>
+                    <p>Residential plots, Homes, Shops</p>
+                    <span class="cat-count">850+ Ads</span>
+                </div>
+
+                <!-- 3. Mobiles & Tablets -->
+                <div class="category-card">
+                    <div class="cat-icon mobile-bg">
+                        <i class="fas fa-mobile-screen-button"></i>
+                    </div>
+                    <h3>Phones & Tablets</h3>
+                    <p>iPhone, Samsung, Accessories</p>
+                    <span class="cat-count">3,120+ Ads</span>
+                </div>
+
+                <!-- 4. Electronics -->
+                <div class="category-card">
+                    <div class="cat-icon elec-bg">
+                        <i class="fas fa-plug-circle-bolt"></i>
+                    </div>
+                    <h3>Electronics</h3>
+                    <p>Laptops, TVs, Appliances</p>
+                    <span class="cat-count">940+ Ads</span>
+                </div>
+
+                <!-- 5. Animals & Livestock -->
+                <div class="category-card">
+                    <div class="cat-icon animal-bg">
+                        <i class="fas fa-paw"></i>
+                    </div>
+                    <h3>Animals & Pets</h3>
+                    <p>Livestock, Birds, Horses, Pets</p>
+                    <span class="cat-count">620+ Ads</span>
+                </div>
+
+                <!-- 6. General Marketplace / Everything -->
+                <div class="category-card">
+                    <div class="cat-icon all-bg">
+                        <i class="fas fa-boxes-stacked"></i>
+                    </div>
+                    <h3>Everything Else</h3>
+                    <p>Furniture, Tools, Fashion & More</p>
+                    <span class="cat-count">4,500+ Ads</span>
+                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- Services Section -->
-    <section class="section services" id="services">
+    <!-- Featured Listings Section -->
+    <section class="section featured" id="featured">
         <div class="container">
             <div class="section-title">
-                <h2>What We Offer</h2>
-                <p>Premium features tailored to scale your brand</p>
+                <h2>Latest Listings</h2>
+                <p>Fresh items recently listed in the Market</p>
             </div>
-            <div class="services-grid">
-                <div class="service-card">
-                    <div class="icon"><i class="fas fa-cart-arrow-down"></i></div>
-                    <h3>E-Commerce Tools</h3>
-                    <p>Smart tools and platforms built for speed, security, and exceptional user experience.</p>
+
+            <div class="featured-grid">
+                
+                <div class="item-card">
+                    <div class="item-badge">Cars</div>
+                    <div class="item-icon-box"><i class="fas fa-car"></i></div>
+                    <div class="item-details">
+                        <h4>Toyota Corolla 2022</h4>
+                        <p class="price">$14,500</p>
+                        <span class="location"><i class="fas fa-location-dot"></i> Kabul, Afghanistan</span>
+                    </div>
                 </div>
-                <div class="service-card">
-                    <div class="icon"><i class="fas fa-cubes"></i></div>
-                    <h3>Digital Products</h3>
-                    <p>High quality, pre-made digital assets and creative kits ready for instant deployment.</p>
+
+                <div class="item-card">
+                    <div class="item-badge">Property</div>
+                    <div class="item-icon-box"><i class="fas fa-house-chimney"></i></div>
+                    <div class="item-details">
+                        <h4>Modern 4-Room House</h4>
+                        <p class="price">$65,000</p>
+                        <span class="location"><i class="fas fa-location-dot"></i> Mazar-i-Sharif</span>
+                    </div>
                 </div>
-                <div class="service-card">
-                    <div class="icon"><i class="fas fa-bolt"></i></div>
-                    <h3>Fast Delivery</h3>
-                    <p>Fast, streamlined workflows that guarantee smooth delivery without delays.</p>
+
+                <div class="item-card">
+                    <div class="item-badge">Mobiles</div>
+                    <div class="item-icon-box"><i class="fas fa-mobile-screen"></i></div>
+                    <div class="item-details">
+                        <h4>iPhone 15 Pro Max 256GB</h4>
+                        <p class="price">$1,150</p>
+                        <span class="location"><i class="fas fa-location-dot"></i> Herat, Afghanistan</span>
+                    </div>
                 </div>
+
+                <div class="item-card">
+                    <div class="item-badge">Livestock</div>
+                    <div class="item-icon-box"><i class="fas fa-horse"></i></div>
+                    <div class="item-details">
+                        <h4>Purebred Riding Horse</h4>
+                        <p class="price">$3,200</p>
+                        <span class="location"><i class="fas fa-location-dot"></i> Kunduz, Afghanistan</span>
+                    </div>
+                </div>
+
             </div>
         </div>
     </section>
 
-    <!-- Products / Portfolio Section -->
-    <section class="section portfolio" id="portfolio">
-        <div class="container">
-            <div class="section-title">
-                <h2>Featured Items</h2>
-                <p>A look at some of our best-selling categories</p>
-            </div>
-            <div class="portfolio-grid">
-                <div class="portfolio-card">
-                    <div class="portfolio-img">
-                        <i class="fas fa-store"></i>
-                    </div>
-                    <h3>Marketplace Storefront</h3>
-                    <p>Complete e-commerce shop package.</p>
-                </div>
-                <div class="portfolio-card">
-                    <div class="portfolio-img">
-                        <i class="fas fa-mobile-screen"></i>
-                    </div>
-                    <h3>Mobile App Templates</h3>
-                    <p>Ultra-responsive mobile interfaces.</p>
-                </div>
-                <div class="portfolio-card">
-                    <div class="portfolio-img">
-                        <i class="fas fa-shield-halved"></i>
-                    </div>
-                    <h3>Security & Hosting Suite</h3>
-                    <p>Cloud management & safety solutions.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
+    <!-- Contact & Feedback Section -->
     <section class="section contact" id="contact">
         <div class="container">
             <div class="section-title">
-                <h2>Contact Market</h2>
-                <p>Questions? We are here to help you</p>
+                <h2>Contact Market Support</h2>
+                <p>Have an inquiry or want to post a featured ad? Message us</p>
             </div>
             <div class="contact-wrapper">
                 <form class="contact-form" id="contact-form">
                     <div class="form-group">
-                        <input type="text" id="name" placeholder="Your Name" required>
+                        <input type="text" placeholder="Your Full Name" required>
                     </div>
                     <div class="form-group">
-                        <input type="email" id="email" placeholder="Your Email" required>
+                        <input type="email" placeholder="Your Email or Phone Number" required>
                     </div>
                     <div class="form-group">
-                        <textarea id="message" rows="5" placeholder="Your Message" required></textarea>
+                        <textarea rows="4" placeholder="Describe what you want to buy or sell..." required></textarea>
                     </div>
                     <button type="submit" class="btn btn-primary">Send Message</button>
                     <p id="form-status" class="status-msg"></p>
@@ -158,16 +235,17 @@
     <!-- Footer -->
     <footer class="footer">
         <div class="container footer-content">
-            <p>&copy; 2026 Market. All rights reserved.</p>
-            <div class="social-links">
-                <a href="#"><i class="fab fa-github"></i></a>
-                <a href="#"><i class="fab fa-twitter"></i></a>
-                <a href="#"><i class="fab fa-linkedin"></i></a>
+            <div class="footer-brand">
+                <p class="footer-logo">MARKET<span>.</span></p>
+                <p>The ultimate marketplace for cars, property, technology & everything.</p>
+            </div>
+            <div class="footer-copy">
+                <p>&copy; 2026 MARKET Platform. All rights reserved.</p>
             </div>
         </div>
     </footer>
 
-    <!-- External JavaScript -->
+    <!-- JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
